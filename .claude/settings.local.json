@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(winget install *)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\usr\\\\bin\\\\ssh-keygen.exe\" -t ed25519 -C \"liww12399@163.com\" -f \"$env:USERPROFILE\\\\.ssh\\\\id_ed25519\" -N '\"\"' -q; if \\($?\\) { Write-Host \"SSH key generated successfully\" } else { Write-Host \"Failed\" })",
+      "PowerShell(New-Item *)",
+      "PowerShell(Start-Service *)",
+      "PowerShell(Get-Service *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\usr\\\\bin\\\\ssh.exe\" -o StrictHostKeyChecking=accept-new -T git@github.com 2>&1)",
+      "PowerShell($env:HOME = $env:USERPROFILE; & \"C:\\\\Program Files\\\\Git\\\\usr\\\\bin\\\\ssh.exe\" -o StrictHostKeyChecking=accept-new -T git@github.com 2>&1)",
+      "PowerShell(Write-Host \"USERPROFILE: $env:USERPROFILE\"; Write-Host \"HOME: $env:HOME\"; Write-Host \"\"; $env:HOME = $env:USERPROFILE; $env:GIT_SSH_COMMAND = '\"C:\\\\Program Files\\\\Git\\\\usr\\\\bin\\\\ssh.exe\"'; $env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\); & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" config --global core.sshCommand \"C:/PROGRA~1/Git/usr/bin/ssh.exe\"; & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" config --global core.sshCommand)",
+      "PowerShell(\\(New-Object -ComObject Scripting.FileSystemObject\\).GetFolder\\($env:USERPROFILE\\).ShortPath)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\); & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" config --global core.sshCommand \"C:/Windows/System32/OpenSSH/ssh.exe\"; Write-Host \"Git SSH command set to Windows SSH\"; Write-Host \"\"; Write-Host \"--- Testing Git SSH to GitHub ---\"; $env:GIT_SSH_COMMAND = \"C:/Windows/System32/OpenSSH/ssh.exe\"; & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" ls-remote git@github.com:wen9977/.github.git 2>&1)",
+      "PowerShell($env:GIT_SSH_COMMAND = \"C:/Windows/System32/OpenSSH/ssh.exe\"; & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" ls-remote git@github.com:wen9977/.git 2>&1)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\); & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" status 2>&1; Write-Host \"---REMOTE---\"; & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" remote -v 2>&1)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\",\"User\"\\); cd \"C:\\\\Users\\\\李文文\\\\Documents\\\\ai1\"; & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" init; Write-Host \"===== Git init done =====\"; & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" add .; Write-Host \"===== Files staged =====\"; & \"C:\\\\Program Files\\\\Git\\\\bin\\\\git.exe\" status)"
+    ]
+  }
+}
